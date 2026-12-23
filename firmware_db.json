@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:00:07",
+  "generated": "2026-12-23T16:00:12",
   "version": "2026_1012_1606",
   "firmware": [
     {
@@ -18,6 +18,477 @@
       "time_count": 0,
       "data_count": null,
       "message_count": null
+    },
+    {
+      "version_date": "20261222_1326",
+      "folder_name": "TY03_TESTER_V40_46K80_20261222_1326_exCanTEST_0x28f0.hex",
+      "folder_path": "D:/yuanyu/OEM/TY03/TESTER/TY03_TESTER_V40_46K80_20261222_1326_exCanTEST",
+      "excel_sheet": "OEM-TY03",
+      "case_name": "OEM-TY03",
+      "change_notes": "新增料號 9QOEM0TA034-0A；9QOEM0TA008、013 改為不限版次（-0*）；LED 檢測 I2C 異常時自動復歸",
+      "release_date": "2026-12-22",
+      "test_results": [
+        "Float_Pin_TEST_result",
+        "TFT_TEST_result",
+        "LED_TEST_result",
+        "IO_DATA_TEST_result",
+        "Light_Sensor_TEST_result",
+        "Fuel_TEST_result",
+        "IO_value_TEST_result",
+        "VER_TEST_result",
+        "Dark_current_TEST_result"
+      ],
+      "test_data": [
+        {
+          "idx": 0,
+          "name": "Dynamic_current_DATA"
+        },
+        {
+          "idx": 1,
+          "name": "Light_sensor_DATA_1"
+        },
+        {
+          "idx": 2,
+          "name": "Light_sensor_DATA_2"
+        },
+        {
+          "idx": 3,
+          "name": "Fuel_DATA_1"
+        },
+        {
+          "idx": 4,
+          "name": "Fuel_DATA_2"
+        },
+        {
+          "idx": 5,
+          "name": "Fuel_DATA_3"
+        },
+        {
+          "idx": 6,
+          "name": "Volt_DATA"
+        },
+        {
+          "idx": 7,
+          "name": "H_beam_DATA"
+        },
+        {
+          "idx": 8,
+          "name": "FL_DATA"
+        },
+        {
+          "idx": 9,
+          "name": "RL_DATA"
+        },
+        {
+          "idx": 10,
+          "name": "FR_DATA"
+        },
+        {
+          "idx": 11,
+          "name": "RR_DATA"
+        },
+        {
+          "idx": 12,
+          "name": "TESTER_NAME_DATA"
+        },
+        {
+          "idx": 13,
+          "name": "TEST_STEP_DATA"
+        },
+        {
+          "idx": 14,
+          "name": "ERR_DATA_1"
+        },
+        {
+          "idx": 15,
+          "name": "ERR_DATA_2"
+        },
+        {
+          "idx": 16,
+          "name": "Second_boot_data"
+        },
+        {
+          "idx": 17,
+          "name": "dark_current_data"
+        }
+      ],
+      "test_steps": {
+        "30": "open_all_led_STEP",
+        "1": "Float_Pin_TEST_STEP_1",
+        "2": "Float_Pin_TEST_STEP_2",
+        "3": "Float_Pin_TEST_STEP_3",
+        "4": "Float_Pin_TEST_STEP_4",
+        "5": "Float_Pin_TEST_STEP_5",
+        "6": "Float_Pin_TEST_STEP_6",
+        "7": "Float_Pin_TEST_STEP_7",
+        "8": "Float_Pin_TEST_STEP_8",
+        "9": "Current_check_STEP_1",
+        "10": "into_ENG_mode_STEP",
+        "11": "TFT_TEST_STEP",
+        "12": "LED_TEST_STEP",
+        "13": "IO_TEST_STEP",
+        "14": "Light_Sensor_TEST_STEP_1",
+        "15": "Light_Sensor_TEST_STEP_2",
+        "16": "Fuel_test_STEP_1",
+        "17": "Fuel_test_STEP_2",
+        "18": "Fuel_test_STEP_3",
+        "19": "Value_test_STEP",
+        "20": "ver_test_STEP",
+        "21": "FL_test_STEP",
+        "22": "RL_test_STEP",
+        "23": "FR_test_STEP",
+        "24": "RR_test_STEP",
+        "31": "Light_Sensor_TEST_STEP_3",
+        "32": "Fuel_test_STEP_4",
+        "33": "into_ENG_mode_STEP_2",
+        "34": "into_ENG_mode_STEP_3",
+        "35": "General_communication_test_STEP",
+        "36": "IO_Value_time_out_STEP",
+        "37": "Current_check_STEP_2"
+      },
+      "ng_reasons": {
+        "30": {
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
+        },
+        "1": {
+          "step_name": "Float_Pin_TEST_STEP_1",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "2": {
+          "step_name": "Float_Pin_TEST_STEP_2",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "3": {
+          "step_name": "Float_Pin_TEST_STEP_3",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "4": {
+          "step_name": "Float_Pin_TEST_STEP_4",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "5": {
+          "step_name": "Float_Pin_TEST_STEP_5",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "6": {
+          "step_name": "Float_Pin_TEST_STEP_6",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "7": {
+          "step_name": "Float_Pin_TEST_STEP_7",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "8": {
+          "step_name": "Float_Pin_TEST_STEP_8",
+          "description": "空腳（Float Pin）電壓檢測失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "9": {
+          "step_name": "Current_check_STEP_1",
+          "description": "電流量測超出規格範圍",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "電流 AD 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "10": {
+          "step_name": "into_ENG_mode_STEP",
+          "description": "into_ENG_mode_STEP 測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            },
+            {
+              "n": 2,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "11": {
+          "step_name": "TFT_TEST_STEP",
+          "description": "TFT 顯示器測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            },
+            {
+              "n": 2,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "12": {
+          "step_name": "LED_TEST_STEP",
+          "description": "LED 電流測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "13": {
+          "step_name": "IO_TEST_STEP",
+          "description": "I/O 訊號測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "14": {
+          "step_name": "Light_Sensor_TEST_STEP_1",
+          "description": "光感測器測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "READ_Value_2 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "15": {
+          "step_name": "Light_Sensor_TEST_STEP_2",
+          "description": "光感測器測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "READ_Value_2 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "16": {
+          "step_name": "Fuel_test_STEP_1",
+          "description": "油量訊號測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "17": {
+          "step_name": "Fuel_test_STEP_2",
+          "description": "油量訊號測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "18": {
+          "step_name": "Fuel_test_STEP_3",
+          "description": "油量訊號測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "旗標值",
+              "map": {}
+            }
+          ]
+        },
+        "19": {
+          "step_name": "Value_test_STEP",
+          "description": "測試失敗",
+          "err_data": []
+        },
+        "20": {
+          "step_name": "ver_test_STEP",
+          "description": "測試失敗",
+          "err_data": [
+            {
+              "n": 2,
+              "meaning": "0, 0, 0, 0 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "21": {
+          "step_name": "FL_test_STEP",
+          "description": "測試失敗",
+          "err_data": []
+        },
+        "22": {
+          "step_name": "RL_test_STEP",
+          "description": "測試失敗",
+          "err_data": []
+        },
+        "23": {
+          "step_name": "FR_test_STEP",
+          "description": "測試失敗",
+          "err_data": []
+        },
+        "24": {
+          "step_name": "RR_test_STEP",
+          "description": "測試失敗",
+          "err_data": []
+        },
+        "31": {
+          "step_name": "Light_Sensor_TEST_STEP_3",
+          "description": "光感測器測試失敗",
+          "err_data": [
+            {
+              "n": 2,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            }
+          ]
+        },
+        "32": {
+          "step_name": "Fuel_test_STEP_4",
+          "description": "油量訊號測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            }
+          ]
+        },
+        "33": {
+          "step_name": "into_ENG_mode_STEP_2",
+          "description": "into_ENG_mode_STEP_2 測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            }
+          ]
+        },
+        "34": {
+          "step_name": "into_ENG_mode_STEP_3",
+          "description": "into_ENG_mode_STEP_3 測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            }
+          ]
+        },
+        "35": {
+          "step_name": "General_communication_test_STEP",
+          "description": "測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "實際測試時間（ms）",
+              "map": {}
+            }
+          ]
+        },
+        "36": {
+          "step_name": "IO_Value_time_out_STEP",
+          "description": "I/O 電壓值測試失敗",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "READ_Value_2 量測值",
+              "map": {}
+            },
+            {
+              "n": 2,
+              "meaning": "READ_Value_2 量測值",
+              "map": {}
+            }
+          ]
+        },
+        "37": {
+          "step_name": "Current_check_STEP_2",
+          "description": "暗電流測試超過0.8mA",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "電流 AD 量測值",
+              "map": {}
+            }
+          ]
+        }
+      },
+      "result_count": 9,
+      "time_count": 1,
+      "data_count": 18,
+      "message_count": 5
     },
     {
       "version_date": "20261203_0848",
@@ -10985,9 +11456,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -16209,9 +16686,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -19369,9 +19852,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -25295,9 +25784,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -27292,9 +27787,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -28591,9 +29092,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -29056,9 +29563,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -31756,9 +32269,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -33318,9 +33837,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -33951,9 +34476,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -34383,9 +34914,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
@@ -35687,9 +36224,15 @@
       },
       "ng_reasons": {
         "30": {
-          "step_name": "Wait_start_STEP",
-          "description": "Wait_start_STEP 測試失敗",
-          "err_data": []
+          "step_name": "open_all_led_STEP",
+          "description": "LED 全開：5 秒內沒收到 16 顆 LED 設定的 ACK，判 CAN BUS NG",
+          "err_data": [
+            {
+              "n": 1,
+              "meaning": "經過時間（10ms 單位）",
+              "map": {}
+            }
+          ]
         },
         "1": {
           "step_name": "Float_Pin_TEST_STEP_1",
